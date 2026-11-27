@@ -1,0 +1,23 @@
+,Metric,Leaderboard #1,Strategy A,Strategy B,A (% of #1),B (% of #1),Better
+caco2_wang,MAE,0.256 (CaliciBoost),0.442 ± 0.023,0.468 ± 0.006,57.9,54.7,A
+hia_hou,AUROC,0.993 (MiniMol),0.843 ± 0.018,0.905 ± 0.025,84.9,91.2,B
+pgp_broccatelli,AUROC,0.938 (MapLight + GNN),0.915 ± 0.013,0.925 ± 0.003,97.6,98.6,B
+bioavailability_ma,AUROC,0.942 (MiniMol),0.666 ± 0.049,0.704 ± 0.017,70.7,74.8,B
+lipophilicity_astrazeneca,MAE,0.456 (MiniMol),0.637 ± 0.008,0.683 ± 0.020,71.6,66.7,A
+solubility_aqsoldb,MAE,0.741 (MiniMol),0.954 ± 0.010,1.139 ± 0.024,77.7,65.1,A
+bbb_martins,AUROC,0.924 (MiniMol),0.856 ± 0.011,0.852 ± 0.013,92.7,92.2,A
+ppbr_az,MAE,7.440 (Gradient Boost),8.484 ± 0.249,9.312 ± 0.394,87.7,79.9,A
+vdss_lombardo,Spearman,0.713 (MapLight + GNN),0.679 ± 0.022,0.648 ± 0.026,95.2,90.9,A
+cyp2d6_veith,AUPRC,0.790 (MapLight + GNN),0.662 ± 0.012,0.590 ± 0.021,83.8,74.7,A
+cyp3a4_veith,AUPRC,0.916 (MapLight + GNN),0.843 ± 0.009,0.786 ± 0.015,92.0,85.8,A
+cyp2c9_veith,AUPRC,0.859 (MapLight + GNN),0.772 ± 0.004,0.731 ± 0.020,89.9,85.1,A
+cyp2d6_substrate_carbonmangels,AUPRC,0.736 (ContextPred),0.522 ± 0.027,0.570 ± 0.012,70.9,77.5,B
+cyp3a4_substrate_carbonmangels,AUROC,0.667 (CFA),0.660 ± 0.024,0.685 ± 0.023,98.9,102.7,B
+cyp2c9_substrate_carbonmangels,AUPRC,0.474 (MiniMol),0.284 ± 0.014,0.344 ± 0.069,59.9,72.7,B
+half_life_obach,Spearman,0.576 (CFA),0.467 ± 0.041,0.492 ± 0.056,81.0,85.4,B
+clearance_microsome_az,Spearman,0.630 (MapLight + GNN),0.524 ± 0.021,0.547 ± 0.016,83.1,86.8,B
+clearance_hepatocyte_az,Spearman,0.536 (CFA),0.461 ± 0.020,0.469 ± 0.024,86.1,87.6,B
+herg,AUROC,0.880 (MapLight + GNN),0.858 ± 0.017,0.862 ± 0.024,97.5,97.9,B
+ames,AUROC,0.871 (ZairaChem),0.827 ± 0.002,0.806 ± 0.026,94.9,92.5,A
+dili,AUROC,0.956 (MiniMol),0.770 ± 0.008,0.782 ± 0.026,80.6,81.8,B
+ld50_zhu,MAE,0.552 (BaseBoosting),0.532 ± 0.012,0.561 ± 0.005,103.8,98.4,A

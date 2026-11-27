@@ -1,0 +1,11 @@
+{
+  "batch_size": 256,
+  "dropout": 0.5,
+  "lr": 0.001,
+  "task_order": "random",
+  "trunk_dims": [
+    512,
+    128
+  ],
+  "weight_decay": 0.0
+}
