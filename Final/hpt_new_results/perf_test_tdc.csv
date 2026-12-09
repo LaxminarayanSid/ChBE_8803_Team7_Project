@@ -1,0 +1,331 @@
+task,metric,score,model,seed
+caco2_wang,MAE,0.5464210510253906,Single-task,2
+hia_hou,AUROC,0.8583333333333334,Single-task,2
+pgp_broccatelli,AUROC,0.9198469387755103,Single-task,2
+bioavailability_ma,AUROC,0.6328983516483516,Single-task,2
+lipophilicity_astrazeneca,MAE,0.8835030794143677,Single-task,2
+solubility_aqsoldb,MAE,1.261075735092163,Single-task,2
+bbb_martins,AUROC,0.8164702581369248,Single-task,2
+ppbr_az,MAE,10.452651977539062,Single-task,2
+vdss_lombardo,Spearman,0.2212022369108692,Single-task,2
+cyp2d6_veith,AUPRC,0.2188184668934021,Single-task,2
+cyp3a4_veith,AUPRC,0.7950253673569603,Single-task,2
+cyp2c9_veith,AUPRC,0.6589152972737994,Single-task,2
+cyp2d6_substrate_carbonmangels,AUPRC,0.484691406808786,Single-task,2
+cyp3a4_substrate_carbonmangels,AUROC,0.5290501446480231,Single-task,2
+cyp2c9_substrate_carbonmangels,AUPRC,0.2850894637576374,Single-task,2
+half_life_obach,Spearman,-0.0547519759505678,Single-task,2
+clearance_microsome_az,Spearman,,Single-task,2
+clearance_hepatocyte_az,Spearman,,Single-task,2
+herg,AUROC,0.7290797058238919,Single-task,2
+ames,AUROC,0.7786231732204516,Single-task,2
+dili,AUROC,0.7120362381363244,Single-task,2
+ld50_zhu,MAE,0.686817467212677,Single-task,2
+caco2_wang,MAE,0.45757153630256653,Strategy A,2
+hia_hou,AUROC,0.8791666666666667,Strategy A,2
+pgp_broccatelli,AUROC,0.92,Strategy A,2
+bioavailability_ma,AUROC,0.6837225274725275,Strategy A,2
+lipophilicity_astrazeneca,MAE,0.6719892024993896,Strategy A,2
+solubility_aqsoldb,MAE,0.9383016228675842,Strategy A,2
+bbb_martins,AUROC,0.8754910213243546,Strategy A,2
+ppbr_az,MAE,8.810972213745117,Strategy A,2
+vdss_lombardo,Spearman,0.6909770298415592,Strategy A,2
+cyp2d6_veith,AUPRC,0.6461555134533602,Strategy A,2
+cyp3a4_veith,AUPRC,0.8367552595917743,Strategy A,2
+cyp2c9_veith,AUPRC,0.7639172131320061,Strategy A,2
+cyp2d6_substrate_carbonmangels,AUPRC,0.5412124809922683,Strategy A,2
+cyp3a4_substrate_carbonmangels,AUROC,0.695274831243973,Strategy A,2
+cyp2c9_substrate_carbonmangels,AUPRC,0.3667650752046535,Strategy A,2
+half_life_obach,Spearman,0.49929920688777935,Strategy A,2
+clearance_microsome_az,Spearman,0.543701950360154,Strategy A,2
+clearance_hepatocyte_az,Spearman,0.4554783530987422,Strategy A,2
+herg,AUROC,0.8584774398727887,Strategy A,2
+ames,AUROC,0.8368093056545135,Strategy A,2
+dili,AUROC,0.772648835202761,Strategy A,2
+ld50_zhu,MAE,0.5460394024848938,Strategy A,2
+caco2_wang,MAE,0.43455538153648376,Strategy B,2
+hia_hou,AUROC,0.8386904761904762,Strategy B,2
+pgp_broccatelli,AUROC,0.9256632653061224,Strategy B,2
+bioavailability_ma,AUROC,0.7177197802197802,Strategy B,2
+lipophilicity_astrazeneca,MAE,0.7085802555084229,Strategy B,2
+solubility_aqsoldb,MAE,1.0010461807250977,Strategy B,2
+bbb_martins,AUROC,0.8427188552188553,Strategy B,2
+ppbr_az,MAE,10.17646312713623,Strategy B,2
+vdss_lombardo,Spearman,0.6456143765664675,Strategy B,2
+cyp2d6_veith,AUPRC,0.6307793183246974,Strategy B,2
+cyp3a4_veith,AUPRC,0.8330311427250032,Strategy B,2
+cyp2c9_veith,AUPRC,0.7481010390968881,Strategy B,2
+cyp2d6_substrate_carbonmangels,AUPRC,0.5429478218586601,Strategy B,2
+cyp3a4_substrate_carbonmangels,AUROC,0.6996142719382835,Strategy B,2
+cyp2c9_substrate_carbonmangels,AUPRC,0.28748424413298335,Strategy B,2
+half_life_obach,Spearman,0.4983425441775462,Strategy B,2
+clearance_microsome_az,Spearman,0.5606847251126764,Strategy B,2
+clearance_hepatocyte_az,Spearman,0.4293499099303641,Strategy B,2
+herg,AUROC,0.8630490956072352,Strategy B,2
+ames,AUROC,0.8248774087053521,Strategy B,2
+dili,AUROC,0.8140638481449525,Strategy B,2
+ld50_zhu,MAE,0.5560057163238525,Strategy B,2
+caco2_wang,MAE,0.6289955377578735,Single-task,4
+hia_hou,AUROC,0.9145833333333333,Single-task,4
+pgp_broccatelli,AUROC,0.9139030612244897,Single-task,4
+bioavailability_ma,AUROC,0.4122596153846155,Single-task,4
+lipophilicity_astrazeneca,MAE,0.9325599670410156,Single-task,4
+solubility_aqsoldb,MAE,1.7297183275222778,Single-task,4
+bbb_martins,AUROC,0.8188973063973064,Single-task,4
+ppbr_az,MAE,12.292756080627441,Single-task,4
+vdss_lombardo,Spearman,0.2274016748897395,Single-task,4
+cyp2d6_veith,AUPRC,0.42818816487819716,Single-task,4
+cyp3a4_veith,AUPRC,0.7798630956019524,Single-task,4
+cyp2c9_veith,AUPRC,0.6411767986851814,Single-task,4
+cyp2d6_substrate_carbonmangels,AUPRC,0.6021782820736005,Single-task,4
+cyp3a4_substrate_carbonmangels,AUROC,0.537970106075217,Single-task,4
+cyp2c9_substrate_carbonmangels,AUPRC,0.23346613586999165,Single-task,4
+half_life_obach,Spearman,0.1549073697278498,Single-task,4
+clearance_microsome_az,Spearman,-0.0764748781000944,Single-task,4
+clearance_hepatocyte_az,Spearman,0.17580740710198062,Single-task,4
+herg,AUROC,0.601470880540648,Single-task,4
+ames,AUROC,0.6582886545424065,Single-task,4
+dili,AUROC,0.6583261432269197,Single-task,4
+ld50_zhu,MAE,0.6788163185119629,Single-task,4
+caco2_wang,MAE,0.4575771987438202,Strategy A,4
+hia_hou,AUROC,0.8738095238095238,Strategy A,4
+pgp_broccatelli,AUROC,0.9314795918367347,Strategy A,4
+bioavailability_ma,AUROC,0.7455357142857143,Strategy A,4
+lipophilicity_astrazeneca,MAE,0.650914192199707,Strategy A,4
+solubility_aqsoldb,MAE,0.9898859858512878,Strategy A,4
+bbb_martins,AUROC,0.8656144781144781,Strategy A,4
+ppbr_az,MAE,8.6018648147583,Strategy A,4
+vdss_lombardo,Spearman,0.6849079041863486,Strategy A,4
+cyp2d6_veith,AUPRC,0.6641061419927655,Strategy A,4
+cyp3a4_veith,AUPRC,0.8411532815735279,Strategy A,4
+cyp2c9_veith,AUPRC,0.7706226116123206,Strategy A,4
+cyp2d6_substrate_carbonmangels,AUPRC,0.6098244367801452,Strategy A,4
+cyp3a4_substrate_carbonmangels,AUROC,0.6935872709739634,Strategy A,4
+cyp2c9_substrate_carbonmangels,AUPRC,0.39807675858083347,Strategy A,4
+half_life_obach,Spearman,0.5418074766407356,Strategy A,4
+clearance_microsome_az,Spearman,0.5505802255290358,Strategy A,4
+clearance_hepatocyte_az,Spearman,0.4685015839760357,Strategy A,4
+herg,AUROC,0.883323394951302,Strategy A,4
+ames,AUROC,0.8316026010955035,Strategy A,4
+dili,AUROC,0.8132010353753236,Strategy A,4
+ld50_zhu,MAE,0.5443388223648071,Strategy A,4
+caco2_wang,MAE,0.4320305585861206,Strategy B,4
+hia_hou,AUROC,0.8803571428571428,Strategy B,4
+pgp_broccatelli,AUROC,0.9241326530612246,Strategy B,4
+bioavailability_ma,AUROC,0.6885302197802198,Strategy B,4
+lipophilicity_astrazeneca,MAE,0.6577159762382507,Strategy B,4
+solubility_aqsoldb,MAE,0.9814130067825317,Strategy B,4
+bbb_martins,AUROC,0.8459175084175083,Strategy B,4
+ppbr_az,MAE,8.821824073791504,Strategy B,4
+vdss_lombardo,Spearman,0.7085805979321491,Strategy B,4
+cyp2d6_veith,AUPRC,0.6490127703868087,Strategy B,4
+cyp3a4_veith,AUPRC,0.8375830293091693,Strategy B,4
+cyp2c9_veith,AUPRC,0.7655651705497173,Strategy B,4
+cyp2d6_substrate_carbonmangels,AUPRC,0.5519489678026017,Strategy B,4
+cyp3a4_substrate_carbonmangels,AUROC,0.7333654773384765,Strategy B,4
+cyp2c9_substrate_carbonmangels,AUPRC,0.4032251800216118,Strategy B,4
+half_life_obach,Spearman,0.5489144547299744,Strategy B,4
+clearance_microsome_az,Spearman,0.5239139260669518,Strategy B,4
+clearance_hepatocyte_az,Spearman,0.44672495768995935,Strategy B,4
+herg,AUROC,0.8403895845756312,Strategy B,4
+ames,AUROC,0.8342494769115698,Strategy B,4
+dili,AUROC,0.8015530629853321,Strategy B,4
+ld50_zhu,MAE,0.554762601852417,Strategy B,4
+caco2_wang,MAE,0.6299394369125366,Single-task,8
+hia_hou,AUROC,0.8910714285714285,Single-task,8
+pgp_broccatelli,AUROC,0.89,Single-task,8
+bioavailability_ma,AUROC,0.6107486263736264,Single-task,8
+lipophilicity_astrazeneca,MAE,0.9294018745422363,Single-task,8
+solubility_aqsoldb,MAE,1.25839102268219,Single-task,8
+bbb_martins,AUROC,0.75918911335578,Single-task,8
+ppbr_az,MAE,11.825387001037598,Single-task,8
+vdss_lombardo,Spearman,-0.007301447491887964,Single-task,8
+cyp2d6_veith,AUPRC,0.28815275829449655,Single-task,8
+cyp3a4_veith,AUPRC,0.8089435313038107,Single-task,8
+cyp2c9_veith,AUPRC,0.6914874656747777,Single-task,8
+cyp2d6_substrate_carbonmangels,AUPRC,0.4505058884126609,Single-task,8
+cyp3a4_substrate_carbonmangels,AUROC,0.516152362584378,Single-task,8
+cyp2c9_substrate_carbonmangels,AUPRC,0.2624047113684236,Single-task,8
+half_life_obach,Spearman,0.10688128002544477,Single-task,8
+clearance_microsome_az,Spearman,0.3796354054457435,Single-task,8
+clearance_hepatocyte_az,Spearman,-0.006238601742654665,Single-task,8
+herg,AUROC,0.5917312661498708,Single-task,8
+ames,AUROC,0.8173301050690412,Single-task,8
+dili,AUROC,0.624676445211389,Single-task,8
+ld50_zhu,MAE,0.7051215171813965,Single-task,8
+caco2_wang,MAE,0.4221458435058594,Strategy A,8
+hia_hou,AUROC,0.9416666666666667,Strategy A,8
+pgp_broccatelli,AUROC,0.9307653061224489,Strategy A,8
+bioavailability_ma,AUROC,0.733173076923077,Strategy A,8
+lipophilicity_astrazeneca,MAE,0.6494948863983154,Strategy A,8
+solubility_aqsoldb,MAE,1.0034244060516357,Strategy A,8
+bbb_martins,AUROC,0.8728815937149271,Strategy A,8
+ppbr_az,MAE,9.569250106811523,Strategy A,8
+vdss_lombardo,Spearman,0.6601049834141012,Strategy A,8
+cyp2d6_veith,AUPRC,0.6671029950125976,Strategy A,8
+cyp3a4_veith,AUPRC,0.849553222153569,Strategy A,8
+cyp2c9_veith,AUPRC,0.7681370106165621,Strategy A,8
+cyp2d6_substrate_carbonmangels,AUPRC,0.6054648017887333,Strategy A,8
+cyp3a4_substrate_carbonmangels,AUROC,0.7032304725168755,Strategy A,8
+cyp2c9_substrate_carbonmangels,AUPRC,0.37919300745128093,Strategy A,8
+half_life_obach,Spearman,0.536589967046521,Strategy A,8
+clearance_microsome_az,Spearman,0.5204010241580586,Strategy A,8
+clearance_hepatocyte_az,Spearman,0.4366279978883435,Strategy A,8
+herg,AUROC,0.8276684555754323,Strategy A,8
+ames,AUROC,0.8380698762319579,Strategy A,8
+dili,AUROC,0.7920621225194132,Strategy A,8
+ld50_zhu,MAE,0.5572180151939392,Strategy A,8
+caco2_wang,MAE,0.41824448108673096,Strategy B,8
+hia_hou,AUROC,0.9226190476190477,Strategy B,8
+pgp_broccatelli,AUROC,0.9360714285714286,Strategy B,8
+bioavailability_ma,AUROC,0.711195054945055,Strategy B,8
+lipophilicity_astrazeneca,MAE,0.6897757649421692,Strategy B,8
+solubility_aqsoldb,MAE,1.00992751121521,Strategy B,8
+bbb_martins,AUROC,0.8436728395061728,Strategy B,8
+ppbr_az,MAE,9.646526336669922,Strategy B,8
+vdss_lombardo,Spearman,0.6842335568913251,Strategy B,8
+cyp2d6_veith,AUPRC,0.650946867984996,Strategy B,8
+cyp3a4_veith,AUPRC,0.8366771253765927,Strategy B,8
+cyp2c9_veith,AUPRC,0.7717521555166077,Strategy B,8
+cyp2d6_substrate_carbonmangels,AUPRC,0.598226704551776,Strategy B,8
+cyp3a4_substrate_carbonmangels,AUROC,0.7321600771456124,Strategy B,8
+cyp2c9_substrate_carbonmangels,AUPRC,0.350916970244745,Strategy B,8
+half_life_obach,Spearman,0.5502385140920178,Strategy B,8
+clearance_microsome_az,Spearman,0.5580490563358346,Strategy B,8
+clearance_hepatocyte_az,Spearman,0.4425725453818136,Strategy B,8
+herg,AUROC,0.82687338501292,Strategy B,8
+ames,AUROC,0.837586281381276,Strategy B,8
+dili,AUROC,0.8140638481449525,Strategy B,8
+ld50_zhu,MAE,0.5903730988502502,Strategy B,8
+caco2_wang,MAE,0.6369726657867432,Single-task,16
+hia_hou,AUROC,0.8214285714285715,Single-task,16
+pgp_broccatelli,AUROC,0.8561479591836735,Single-task,16
+bioavailability_ma,AUROC,0.5989010989010989,Single-task,16
+lipophilicity_astrazeneca,MAE,0.9290928840637207,Single-task,16
+solubility_aqsoldb,MAE,1.7349134683609009,Single-task,16
+bbb_martins,AUROC,0.8550084175084175,Single-task,16
+ppbr_az,MAE,12.225285530090332,Single-task,16
+vdss_lombardo,Spearman,0.21292042104631417,Single-task,16
+cyp2d6_veith,AUPRC,0.30695291050099593,Single-task,16
+cyp3a4_veith,AUPRC,0.8203567460803369,Single-task,16
+cyp2c9_veith,AUPRC,0.6422259795718135,Single-task,16
+cyp2d6_substrate_carbonmangels,AUPRC,0.4842272233837011,Single-task,16
+cyp3a4_substrate_carbonmangels,AUROC,0.555930568948891,Single-task,16
+cyp2c9_substrate_carbonmangels,AUPRC,0.35926137048502893,Single-task,16
+half_life_obach,Spearman,0.02234800156234813,Single-task,16
+clearance_microsome_az,Spearman,0.11475273686116239,Single-task,16
+clearance_hepatocyte_az,Spearman,0.33431738675430805,Single-task,16
+herg,AUROC,0.5191810773206122,Single-task,16
+ames,AUROC,0.7959471527547175,Single-task,16
+dili,AUROC,0.6197152717860224,Single-task,16
+ld50_zhu,MAE,0.7335333228111267,Single-task,16
+caco2_wang,MAE,0.4738083481788635,Strategy A,16
+hia_hou,AUROC,0.8482142857142857,Strategy A,16
+pgp_broccatelli,AUROC,0.9398469387755101,Strategy A,16
+bioavailability_ma,AUROC,0.679945054945055,Strategy A,16
+lipophilicity_astrazeneca,MAE,0.6764670610427856,Strategy A,16
+solubility_aqsoldb,MAE,0.9943587779998779,Strategy A,16
+bbb_martins,AUROC,0.8571127946127947,Strategy A,16
+ppbr_az,MAE,8.425119400024414,Strategy A,16
+vdss_lombardo,Spearman,0.721184805891134,Strategy A,16
+cyp2d6_veith,AUPRC,0.6716700990194107,Strategy A,16
+cyp3a4_veith,AUPRC,0.8432911215856103,Strategy A,16
+cyp2c9_veith,AUPRC,0.7830871514833236,Strategy A,16
+cyp2d6_substrate_carbonmangels,AUPRC,0.5922067241691744,Strategy A,16
+cyp3a4_substrate_carbonmangels,AUROC,0.7092574734811958,Strategy A,16
+cyp2c9_substrate_carbonmangels,AUPRC,0.4372829922387591,Strategy A,16
+half_life_obach,Spearman,0.5943857546228549,Strategy A,16
+clearance_microsome_az,Spearman,0.5071302819122779,Strategy A,16
+clearance_hepatocyte_az,Spearman,0.46464595154576327,Strategy A,16
+herg,AUROC,0.8479427549194991,Strategy A,16
+ames,AUROC,0.8318476224865159,Strategy A,16
+dili,AUROC,0.7985332182916307,Strategy A,16
+ld50_zhu,MAE,0.5460463166236877,Strategy A,16
+caco2_wang,MAE,0.46200740337371826,Strategy B,16
+hia_hou,AUROC,0.8958333333333334,Strategy B,16
+pgp_broccatelli,AUROC,0.9292857142857144,Strategy B,16
+bioavailability_ma,AUROC,0.6909340659340659,Strategy B,16
+lipophilicity_astrazeneca,MAE,0.650688886642456,Strategy B,16
+solubility_aqsoldb,MAE,1.0311462879180908,Strategy B,16
+bbb_martins,AUROC,0.8390712682379349,Strategy B,16
+ppbr_az,MAE,8.718810081481934,Strategy B,16
+vdss_lombardo,Spearman,0.6834544096580436,Strategy B,16
+cyp2d6_veith,AUPRC,0.6411821385026318,Strategy B,16
+cyp3a4_veith,AUPRC,0.8343251546782716,Strategy B,16
+cyp2c9_veith,AUPRC,0.77030993736751,Strategy B,16
+cyp2d6_substrate_carbonmangels,AUPRC,0.5950169173917643,Strategy B,16
+cyp3a4_substrate_carbonmangels,AUROC,0.7184185149469624,Strategy B,16
+cyp2c9_substrate_carbonmangels,AUPRC,0.3693446428717524,Strategy B,16
+half_life_obach,Spearman,0.5608524602212636,Strategy B,16
+clearance_microsome_az,Spearman,0.5692131600420258,Strategy B,16
+clearance_hepatocyte_az,Spearman,0.43716141407414727,Strategy B,16
+herg,AUROC,0.849731663685152,Strategy B,16
+ames,AUROC,0.824574355932258,Strategy B,16
+dili,AUROC,0.8041415012942191,Strategy B,16
+ld50_zhu,MAE,0.5682117342948914,Strategy B,16
+caco2_wang,MAE,0.6337361931800842,Single-task,32
+hia_hou,AUROC,0.8166666666666667,Single-task,32
+pgp_broccatelli,AUROC,0.7521938775510205,Single-task,32
+bioavailability_ma,AUROC,0.5243818681318682,Single-task,32
+lipophilicity_astrazeneca,MAE,0.9453378319740295,Single-task,32
+solubility_aqsoldb,MAE,1.5085495710372925,Single-task,32
+bbb_martins,AUROC,0.8465347923681257,Single-task,32
+ppbr_az,MAE,12.271413803100586,Single-task,32
+vdss_lombardo,Spearman,0.05265639314685012,Single-task,32
+cyp2d6_veith,AUPRC,0.5703595279452236,Single-task,32
+cyp3a4_veith,AUPRC,0.8182400802864788,Single-task,32
+cyp2c9_veith,AUPRC,0.6831946750943626,Single-task,32
+cyp2d6_substrate_carbonmangels,AUPRC,0.33866977784240626,Single-task,32
+cyp3a4_substrate_carbonmangels,AUROC,0.5701542912246865,Single-task,32
+cyp2c9_substrate_carbonmangels,AUPRC,0.2543372598283013,Single-task,32
+half_life_obach,Spearman,,Single-task,32
+clearance_microsome_az,Spearman,0.10010997151602985,Single-task,32
+clearance_hepatocyte_az,Spearman,0.06940229060129141,Single-task,32
+herg,AUROC,0.7284834029020075,Single-task,32
+ames,AUROC,0.7760762403401928,Single-task,32
+dili,AUROC,0.5560828300258842,Single-task,32
+ld50_zhu,MAE,0.7718335390090942,Single-task,32
+caco2_wang,MAE,0.4655331075191498,Strategy A,32
+hia_hou,AUROC,0.9172619047619048,Strategy A,32
+pgp_broccatelli,AUROC,0.9288775510204083,Strategy A,32
+bioavailability_ma,AUROC,0.6778846153846153,Strategy A,32
+lipophilicity_astrazeneca,MAE,0.6346890330314636,Strategy A,32
+solubility_aqsoldb,MAE,0.9737213253974915,Strategy A,32
+bbb_martins,AUROC,0.8625,Strategy A,32
+ppbr_az,MAE,8.637957572937012,Strategy A,32
+vdss_lombardo,Spearman,0.686848315350869,Strategy A,32
+cyp2d6_veith,AUPRC,0.67568858899063,Strategy A,32
+cyp3a4_veith,AUPRC,0.853650770143181,Strategy A,32
+cyp2c9_veith,AUPRC,0.7904663984818097,Strategy A,32
+cyp2d6_substrate_carbonmangels,AUPRC,0.5862065008807746,Strategy A,32
+cyp3a4_substrate_carbonmangels,AUROC,0.7229990356798458,Strategy A,32
+cyp2c9_substrate_carbonmangels,AUPRC,0.33392355046903816,Strategy A,32
+half_life_obach,Spearman,0.5894807707519334,Strategy A,32
+clearance_microsome_az,Spearman,0.5483037857044594,Strategy A,32
+clearance_hepatocyte_az,Spearman,0.47515711438561736,Strategy A,32
+herg,AUROC,0.8308487378254821,Strategy A,32
+ames,AUROC,0.8377571515618502,Strategy A,32
+dili,AUROC,0.7851596203623813,Strategy A,32
+ld50_zhu,MAE,0.5294859409332275,Strategy A,32
+caco2_wang,MAE,0.46716076135635376,Strategy B,32
+hia_hou,AUROC,0.8892857142857143,Strategy B,32
+pgp_broccatelli,AUROC,0.9303571428571429,Strategy B,32
+bioavailability_ma,AUROC,0.7324862637362637,Strategy B,32
+lipophilicity_astrazeneca,MAE,0.6672190427780151,Strategy B,32
+solubility_aqsoldb,MAE,0.9664061069488525,Strategy B,32
+bbb_martins,AUROC,0.8602833894500561,Strategy B,32
+ppbr_az,MAE,8.471189498901367,Strategy B,32
+vdss_lombardo,Spearman,0.6890595940481185,Strategy B,32
+cyp2d6_veith,AUPRC,0.6431923444135099,Strategy B,32
+cyp3a4_veith,AUPRC,0.8357173742636126,Strategy B,32
+cyp2c9_veith,AUPRC,0.7733351180556709,Strategy B,32
+cyp2d6_substrate_carbonmangels,AUPRC,0.6059264149123658,Strategy B,32
+cyp3a4_substrate_carbonmangels,AUROC,0.6837029893924783,Strategy B,32
+cyp2c9_substrate_carbonmangels,AUPRC,0.32149963297059037,Strategy B,32
+half_life_obach,Spearman,0.5266225435967594,Strategy B,32
+clearance_microsome_az,Spearman,0.49469663794937,Strategy B,32
+clearance_hepatocyte_az,Spearman,0.45272034081992896,Strategy B,32
+herg,AUROC,0.8497316636851521,Strategy B,32
+ames,AUROC,0.8237554686517699,Strategy B,32
+dili,AUROC,0.7566867989646247,Strategy B,32
+ld50_zhu,MAE,0.5514061450958252,Strategy B,32
